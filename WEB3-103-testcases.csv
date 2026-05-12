@@ -1,0 +1,19 @@
+Test Case ID,Test Scenario,Priority,Category
+TC-PRD-001,"Verify that the SendBottomSheet displays correctly after the new BottomSheetHelper implementation.",High,Functional
+TC-PRD-002,"Check the visual layout of the TokenDetailBottomSheet to ensure it matches design specifications.",Medium,UI
+TC-PRD-003,"Attempt to trigger the Recover wallet BottomSheet on iOS multiple times and verify it shows only once.",High,Negative
+TC-PRD-004,"Validate that the SendBottomSheet allows sending tokens without any errors after the fix is applied.",High,Positive
+TC-PRD-005,"Perform an end-to-end test of sending tokens using the SendBottomSheet and verifying the transaction on the main interface.",High,E2E
+TC-PRD-006,"Ensure that the TokenDetailBottomSheet correctly displays all token details after invocation.",Medium,Functional
+TC-PRD-007,"Verify the Back button functionality in the SendBottomSheet closes it correctly.",Medium,UI
+TC-PRD-008,"Attempt to access the TokenDetailBottomSheet without any token selected and check for proper error handling.",High,Negative
+TC-PRD-009,"Check if the Recover wallet BottomSheet is properly dismissed when the user clicks outside of it.",Medium,UI
+TC-PRD-010,"Validate that a user can successfully navigate back and forth between bottom sheets without any issues.",Low,E2E
+TC-PRD-011,"Test if all buttons in the SendBottomSheet trigger the intended action when clicked.",High,Functional
+TC-PRD-012,"Verify that the TokenDetailBottomSheet has a consistent style across different devices and screen sizes.",Medium,UI
+TC-PRD-013,"Attempt to send tokens while the SendBottomSheet is in a loading state and verify appropriate feedback is provided.",High,Negative
+TC-PRD-014,"Confirm that the SendBottomSheet displays a confirmation message when a transaction is successfully initiated.",High,Positive
+TC-PRD-015,"Check for any security vulnerabilities such as unauthorized access to the SendBottomSheet functionality.",High,Security
+TC-PRD-016,"Validate that attempting to open the TokenDetailBottomSheet with invalid data does not crash the application.",High,Negative
+TC-PRD-017,"Ensure the SendBottomSheet provides the correct feedback for insufficient funds during a transaction initiation.",Medium,Negative
+TC-PRD-018,"Test that user input in the SendBottomSheet is sanitized to prevent injection attacks.",High,Security
